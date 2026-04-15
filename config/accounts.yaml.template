@@ -1,0 +1,9 @@
+anthropic_api_key: "sk-ant-XXXXXXXXXXXXXXXX"
+
+accounts:
+  "1234567890":                            # Google Ads client account ID (10 digits, no dashes)
+    name: "Brand A - UK"
+    ga4_property_id: "properties/111111111"
+  "0987654321":
+    name: "Brand B - DE"
+    ga4_property_id: "properties/222222222"

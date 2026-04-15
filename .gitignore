@@ -1,0 +1,18 @@
+# Credentials — never commit these
+config/service_account.json
+config/google_ads.yaml
+config/accounts.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Python path marker
+*.pth

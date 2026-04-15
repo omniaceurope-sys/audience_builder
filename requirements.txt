@@ -1,0 +1,24 @@
+# Audience Builder Agent — Python dependencies
+
+# Web scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Google Analytics 4 Admin API
+google-analytics-admin>=0.22.0
+google-auth>=2.28.0
+
+# Google Ads API
+google-ads>=24.0.0
+
+# Anthropic Claude (AI analysis layer)
+anthropic>=0.28.0
+
+# Config parsing
+pyyaml>=6.0.1
+
+# Streamlit UI
+streamlit>=1.35.0
+pandas>=2.2.0
+openpyxl>=3.1.0

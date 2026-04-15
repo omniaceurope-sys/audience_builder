@@ -1,0 +1,6 @@
+developer_token: "XXXXXXXXXXXXXXXX"
+client_id: "XXXXXXXX.apps.googleusercontent.com"
+client_secret: "XXXXXXXX"
+refresh_token: "1//XXXXXXXX"
+login_customer_id: "XXXXXXXXXX"            # Your MCC (manager) account ID — stays constant
+use_proto_plus: True
